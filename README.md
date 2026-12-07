@@ -20,6 +20,7 @@ Analyses were run on ASU's Sol supercomputer.
 
 ## Repository contents
 ```
+Meka_BIO549_Supplementary/
 Figures/              Fig 1 to 5 from the report
 Tables/               Taxon sampling, alignment QC summary, reproductive mode coding
 Data_and_analyses/
