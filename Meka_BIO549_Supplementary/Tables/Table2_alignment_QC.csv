@@ -1,0 +1,15 @@
+Metric,Full alignment (IQ-TREE),Trimmed alignment (RevBayes)
+Sequences,80,80
+Alignment length (columns),1537,639
+Gaps and missing data (%),55.7,0.5
+Bases per sequence (min / median / max),629 / 646 / 1537,591 / 639 / 639
+Coverage in MView (min to max),,92.5% to 100%
+Identity to D. ambigua in MView (min to max),,75.2% to 82.0%
+Variable sites,528,287
+Parsimony-informative sites,287,266
+Constant sites,1009,352
+GC content (%),40.8,41.3
+Stop codons (EMBOSS Transeq),not checked,0
+Internal gaps not a multiple of 3,not checked,0
+Mean pairwise p-distance (all / 1st+2nd / 3rd positions),,0.205 / 0.045 / 0.524
+Identical sequences,,D. pileata and D. schodleri (p = 0)

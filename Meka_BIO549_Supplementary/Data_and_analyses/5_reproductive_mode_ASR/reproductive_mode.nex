@@ -1,0 +1,88 @@
+#NEXUS
+
+Begin data;
+  Dimensions ntax=80 nchar=1;
+  Format datatype=Standard missing=? gap=- symbols="01";
+  Matrix
+    Daphnia_ambigua              0
+    Daphnia_angulata             0
+    Daphnia_arenata              0
+    Daphnia_atkinsoni            0
+    Daphnia_barbata              0
+    Daphnia_carinata             0
+    Daphnia_catawba              0
+    Daphnia_cephalata            0
+    Daphnia_cheraphila           0
+    Daphnia_citrina              0
+    Daphnia_cucullata            0
+    Daphnia_curvirostris         0
+    Daphnia_dadayana             0
+    Daphnia_dentifera            0
+    Daphnia_dubia                0
+    Daphnia_exilis               0
+    Daphnia_galeata              0
+    Daphnia_gessneri             0
+    Daphnia_hispanica            0
+    Daphnia_inopinata            0
+    Daphnia_ishidai              0
+    Daphnia_jejuana              0
+    Daphnia_jollyi               0
+    Daphnia_korovchinskyi        0
+    Daphnia_lacustris            0
+    Daphnia_laevis               0
+    Daphnia_longicephala         0
+    Daphnia_longiremis           0
+    Daphnia_longispina           0
+    Daphnia_lumholtzi            0
+    Daphnia_magna                0
+    Daphnia_magniceps            0
+    Daphnia_mediterranea         0
+    Daphnia_melanica             0
+    Daphnia_mendotae             0
+    Daphnia_menucoensis          0
+    Daphnia_middendorffiana      1
+    Daphnia_minnehaha            0
+    Daphnia_mitsukuri            0
+    Daphnia_muddensis            0
+    Daphnia_neocitrina           0
+    Daphnia_neoobtusa            0
+    Daphnia_neosalinifera        0
+    Daphnia_nivalis              0
+    Daphnia_obtusa               0
+    Daphnia_occidentalis         0
+    Daphnia_oregonensis          0
+    Daphnia_ornithocephala       0
+    Daphnia_parvula              0
+    Daphnia_peruviana            0
+    Daphnia_pileata              0
+    Daphnia_projecta             0
+    Daphnia_prolata              0
+    Daphnia_pulex                1
+    Daphnia_pulicaria            1
+    Daphnia_queenslandensis      0
+    Daphnia_reflexa              0
+    Daphnia_retrocurva           0
+    Daphnia_salina               0
+    Daphnia_salinifera           0
+    Daphnia_schodleri            0
+    Daphnia_similis              0
+    Daphnia_similoides           0
+    Daphnia_sinensis             0
+    Daphnia_sinevi               0
+    Daphnia_spinulata            0
+    Daphnia_studeri              0
+    Daphnia_tenebrosa            1
+    Daphnia_tewaipounamu         0
+    Daphnia_thomsoni             0
+    Daphnia_tibetana             0
+    Daphnia_umbra                0
+    Daphnia_villosa              0
+    Daphniopsis_australis        0
+    Daphniopsis_ephemeralis      0
+    Daphniopsis_pusilla          0
+    Daphniopsis_quadrangula      0
+    Daphniopsis_truncata         0
+    Daphniopsis_wardi            0
+    Simocephalus_vetulus         ?
+  ;
+End;

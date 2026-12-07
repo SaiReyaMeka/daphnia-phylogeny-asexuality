@@ -1,0 +1,91 @@
+#NEXUS
+
+	Begin taxa;
+	Dimensions ntax=80;
+	Taxlabels
+		Daphnia_ambigua
+		Daphnia_angulata
+		Daphnia_arenata
+		Daphnia_atkinsoni
+		Daphnia_barbata
+		Daphnia_carinata
+		Daphnia_catawba
+		Daphnia_cephalata
+		Daphnia_cheraphila
+		Daphnia_citrina
+		Daphnia_cucullata
+		Daphnia_curvirostris
+		Daphnia_dadayana
+		Daphnia_dentifera
+		Daphnia_dubia
+		Daphnia_exilis
+		Daphnia_galeata
+		Daphnia_gessneri
+		Daphnia_hispanica
+		Daphnia_inopinata
+		Daphnia_ishidai
+		Daphnia_jejuana
+		Daphnia_jollyi
+		Daphnia_korovchinskyi
+		Daphnia_lacustris
+		Daphnia_laevis
+		Daphnia_longicephala
+		Daphnia_longiremis
+		Daphnia_longispina
+		Daphnia_lumholtzi
+		Daphnia_magna
+		Daphnia_magniceps
+		Daphnia_mediterranea
+		Daphnia_melanica
+		Daphnia_mendotae
+		Daphnia_menucoensis
+		Daphnia_middendorffiana
+		Daphnia_minnehaha
+		Daphnia_mitsukuri
+		Daphnia_muddensis
+		Daphnia_neocitrina
+		Daphnia_neoobtusa
+		Daphnia_neosalinifera
+		Daphnia_nivalis
+		Daphnia_obtusa
+		Daphnia_occidentalis
+		Daphnia_oregonensis
+		Daphnia_ornithocephala
+		Daphnia_parvula
+		Daphnia_peruviana
+		Daphnia_pileata
+		Daphnia_projecta
+		Daphnia_prolata
+		Daphnia_pulex
+		Daphnia_pulicaria
+		Daphnia_queenslandensis
+		Daphnia_reflexa
+		Daphnia_retrocurva
+		Daphnia_salina
+		Daphnia_salinifera
+		Daphnia_schodleri
+		Daphnia_similis
+		Daphnia_similoides
+		Daphnia_sinensis
+		Daphnia_sinevi
+		Daphnia_spinulata
+		Daphnia_studeri
+		Daphnia_tenebrosa
+		Daphnia_tewaipounamu
+		Daphnia_thomsoni
+		Daphnia_tibetana
+		Daphnia_umbra
+		Daphnia_villosa
+		Daphniopsis_australis
+		Daphniopsis_ephemeralis
+		Daphniopsis_pusilla
+		Daphniopsis_quadrangula
+		Daphniopsis_truncata
+		Daphniopsis_wardi
+		Simocephalus_vetulus
+		;
+End;
+
+Begin trees;
+tree TREE1 = [&R](((((((((((((((Daphnia_middendorffiana[&index=3]:2.975348,Daphnia_pulicaria[&index=57]:2.975348)[&index=81,posterior=0.591606,age_95%_HPD={0.344645,7.0861}]:1.181812,Daphnia_melanica[&index=41]:4.157160)[&index=82,posterior=0.240839,age_95%_HPD={0.834007,9.01352}]:3.734236,(Daphnia_arenata[&index=23]:2.917647,Daphnia_pulex[&index=58]:2.917647)[&index=83,posterior=0.409394,age_95%_HPD={0.285413,7.69282}]:4.973749)[&index=84,posterior=1.000000,age_95%_HPD={1.74287,17.581}]:11.964164,Daphnia_tenebrosa[&index=21]:19.855560)[&index=85,posterior=1.000000,age_95%_HPD={5.55793,38.7758}]:30.199599,((Daphnia_neoobtusa[&index=38]:34.702869,Daphnia_obtusa[&index=40]:34.702869)[&index=86,posterior=0.624917,age_95%_HPD={12.3815,61.4656}]:7.810402,(Daphnia_oregonensis[&index=37]:29.381514,Daphnia_villosa[&index=49]:29.381514)[&index=87,posterior=0.908394,age_95%_HPD={10.593,50.4823}]:13.131757)[&index=88,posterior=0.236842,age_95%_HPD={20.9786,67.09}]:7.541889)[&index=89,posterior=0.184877,age_95%_HPD={23.8997,71.1662}]:7.647208,Daphnia_mitsukuri[&index=66]:57.702367)[&index=90,posterior=0.085943,age_95%_HPD={25.263,83.2357}]:9.358453,((Daphnia_parvula[&index=14]:4.953871,Daphnia_retrocurva[&index=70]:4.953871)[&index=91,posterior=1.000000,age_95%_HPD={0.376718,14.9619}]:34.835930,Daphnia_minnehaha[&index=19]:39.789801)[&index=92,posterior=0.161559,age_95%_HPD={14.0234,66.5293}]:27.271019)[&index=93,posterior=0.084277,age_95%_HPD={38.7624,100.582}]:1.863519,(Daphnia_pileata[&index=33]:0.855462,Daphnia_schodleri[&index=42]:0.855462)[&index=94,posterior=1.000000,age_95%_HPD={0.000785,3.18858}]:68.068878)[&index=95,posterior=0.164224,age_95%_HPD={35.9865,99.8942}]:6.144305,Daphnia_catawba[&index=61]:75.068645)[&index=96,posterior=0.404730,age_95%_HPD={39.6248,107.255}]:22.663417,(((Daphnia_ambigua[&index=67]:52.425270,Daphniopsis_ephemeralis[&index=8]:52.425270)[&index=97,posterior=0.572285,age_95%_HPD={15.922,97.7439}]:19.042867,Daphnia_longiremis[&index=18]:71.468137)[&index=98,posterior=0.119587,age_95%_HPD={33.0226,113.823}]:6.630683,(Daphnia_cheraphila[&index=28]:28.912976,Daphnia_prolata[&index=26]:28.912976)[&index=99,posterior=1.000000,age_95%_HPD={9.02194,55.6035}]:49.185844)[&index=100,posterior=0.102265,age_95%_HPD={38.7315,109.866}]:19.633242)[&index=101,posterior=0.429714,age_95%_HPD={63.593,136.724}]:16.611018,(((Daphnia_citrina[&index=79]:34.021069,Daphnia_neocitrina[&index=34]:34.021069)[&index=102,posterior=1.000000,age_95%_HPD={9.61315,64.4103}]:35.466655,(Daphnia_ishidai[&index=74]:2.612007,Daphnia_korovchinskyi[&index=10]:2.612007)[&index=103,posterior=1.000000,age_95%_HPD={0.042041,10.8156}]:66.875717)[&index=104,posterior=0.904397,age_95%_HPD={30.0953,112.021}]:26.428432,((Daphnia_dadayana[&index=29]:59.344009,Daphnia_peruviana[&index=56]:59.344009)[&index=105,posterior=0.144903,age_95%_HPD={23.6807,99.7183}]:15.719406,Daphnia_hispanica[&index=53]:75.063415)[&index=106,posterior=0.172219,age_95%_HPD={33.0211,113.838}]:20.852741)[&index=107,posterior=0.259161,age_95%_HPD={53.4893,136.911}]:18.426924)[&index=108,posterior=0.762159,age_95%_HPD={76.1107,153.506}]:13.468051,(((((Daphnia_galeata[&index=27]:2.908646,Daphnia_mendotae[&index=39]:2.908646)[&index=109,posterior=1.000000,age_95%_HPD={0.14232,8.96893}]:15.941334,Daphnia_cucullata[&index=55]:18.849980)[&index=110,posterior=1.000000,age_95%_HPD={4.04468,37.6115}]:21.759411,(Daphnia_dentifera[&index=15]:15.365891,Daphnia_longispina[&index=43]:15.365891)[&index=111,posterior=1.000000,age_95%_HPD={2.81529,34.8286}]:25.243500)[&index=112,posterior=0.828115,age_95%_HPD={15.4977,69.9055}]:17.067973,(Daphnia_lacustris[&index=48]:29.536197,Daphnia_umbra[&index=25]:29.536197)[&index=113,posterior=0.927715,age_95%_HPD={5.88515,56.8885}]:28.141168)[&index=114,posterior=1.000000,age_95%_HPD={26.4089,96.0189}]:45.920655,(((Daphnia_gessneri[&index=73]:32.720591,Daphnia_laevis[&index=16]:32.720591)[&index=115,posterior=0.970686,age_95%_HPD={6.50578,63.5375}]:29.009670,Daphnia_dubia[&index=5]:61.730261)[&index=116,posterior=0.701199,age_95%_HPD={26.021,99.0413}]:23.252575,((Daphnia_jejuana[&index=50]:25.362149,Daphnia_sinevi[&index=45]:25.362149)[&index=117,posterior=1.000000,age_95%_HPD={6.59347,52.2066}]:34.140791,Daphnia_curvirostris[&index=63]:59.502940)[&index=118,posterior=0.859760,age_95%_HPD={26.156,97.9978}]:25.479896)[&index=119,posterior=0.505996,age_95%_HPD={47.8286,125.13}]:18.615183)[&index=120,posterior=0.884077,age_95%_HPD={62.7473,151.496}]:24.213111)[&index=121,posterior=0.312125,age_95%_HPD={91.9185,170.053}]:17.019110,((((((((Daphnia_carinata[&index=46]:1.032409,Daphnia_similis[&index=24]:1.032409)[&index=122,posterior=0.724850,age_95%_HPD={0.023469,3.15067}]:3.810880,(Daphnia_similoides[&index=59]:1.045868,Daphnia_sinensis[&index=11]:1.045868)[&index=123,posterior=0.412059,age_95%_HPD={0.012424,3.32349}]:3.797420)[&index=124,posterior=0.999334,age_95%_HPD={0.339035,15.4301}]:23.180679,Daphnia_inopinata[&index=30]:28.023967)[&index=125,posterior=1.000000,age_95%_HPD={4.60788,60.4404}]:39.831687,(Daphnia_barbata[&index=31]:46.642715,Daphnia_ornithocephala[&index=6]:46.642715)[&index=126,posterior=0.958694,age_95%_HPD={12.5582,81.5863}]:21.212940)[&index=127,posterior=0.316789,age_95%_HPD={31.708,104.036}]:19.249446,((((Daphniopsis_australis[&index=60]:25.724952,Daphniopsis_wardi[&index=77]:25.724952)[&index=128,posterior=0.996003,age_95%_HPD={8.9121,48.8803}]:14.987636,Daphnia_queenslandensis[&index=80]:40.712588)[&index=129,posterior=0.498668,age_95%_HPD={18.884,66.74}]:7.017326,Daphniopsis_truncata[&index=72]:47.729914)[&index=130,posterior=0.213524,age_95%_HPD={22.8414,72.918}]:15.144317,(Daphniopsis_pusilla[&index=51]:37.294452,Daphniopsis_quadrangula[&index=54]:37.294452)[&index=131,posterior=0.418721,age_95%_HPD={16.2607,62.2997}]:25.579780)[&index=132,posterior=0.775150,age_95%_HPD={34.4376,96.4686}]:24.230869)[&index=133,posterior=0.890073,age_95%_HPD={51.1749,127.415}]:15.848576,((Daphnia_atkinsoni[&index=68]:43.548260,Daphnia_studeri[&index=65]:43.548260)[&index=134,posterior=0.903065,age_95%_HPD={10.786,81.9338}]:25.591787,Daphnia_tibetana[&index=62]:69.140047)[&index=135,posterior=0.500666,age_95%_HPD={29.6913,112.247}]:33.813629)[&index=136,posterior=0.130913,age_95%_HPD={66.2384,149.408}]:10.079150,(Daphnia_lumholtzi[&index=75]:59.864666,Daphnia_magna[&index=7]:59.864666)[&index=137,posterior=0.823451,age_95%_HPD={14.2323,107.77}]:53.168161)[&index=138,posterior=0.438041,age_95%_HPD={68.5544,155.89}]:15.072801,((((((Daphnia_angulata[&index=20]:18.900744,Daphnia_magniceps[&index=32]:18.900744)[&index=139,posterior=0.550300,age_95%_HPD={5.13115,35.3571}]:11.438990,(Daphnia_nivalis[&index=35]:8.600069,Daphnia_thomsoni[&index=44]:8.600069)[&index=140,posterior=1.000000,age_95%_HPD={0.929823,20.3843}]:21.739664)[&index=141,posterior=0.998001,age_95%_HPD={10.7122,53.0705}]:19.909353,(Daphnia_longicephala[&index=64]:15.020933,Daphnia_muddensis[&index=22]:15.020933)[&index=142,posterior=1.000000,age_95%_HPD={1.62236,35.6091}]:35.228154)[&index=143,posterior=0.993338,age_95%_HPD={22.7904,83.1253}]:12.422909,Daphnia_jollyi[&index=71]:62.671995)[&index=144,posterior=0.300466,age_95%_HPD={30.9152,94.3385}]:6.837087,(Daphnia_neosalinifera[&index=9]:40.425191,Daphnia_salinifera[&index=12]:40.425191)[&index=145,posterior=0.943371,age_95%_HPD={10.6447,73.4888}]:29.083892)[&index=146,posterior=0.167888,age_95%_HPD={34.1548,105.759}]:23.661530,(((Daphnia_cephalata[&index=4]:2.736687,Daphnia_projecta[&index=36]:2.736687)[&index=147,posterior=1.000000,age_95%_HPD={0.102943,9.31226}]:22.676132,Daphnia_reflexa[&index=47]:25.412819)[&index=148,posterior=1.000000,age_95%_HPD={5.57001,51.2385}]:25.092635,Daphnia_tewaipounamu[&index=76]:50.505454)[&index=149,posterior=0.351099,age_95%_HPD={14.9657,84.0911}]:42.665159)[&index=150,posterior=0.978015,age_95%_HPD={52.4753,135.564}]:34.935015)[&index=151,posterior=0.220187,age_95%_HPD={82.0432,173.081}]:16.724612)[&index=152,posterior=0.339773,age_95%_HPD={103.782,190.453}]:19.949520,((((Daphnia_exilis[&index=69]:5.238420,Daphnia_spinulata[&index=2]:5.238420)[&index=153,posterior=1.000000,age_95%_HPD={0.291716,18.2573}]:50.800041,Daphnia_mediterranea[&index=13]:56.038461)[&index=154,posterior=0.609260,age_95%_HPD={18.372,104.682}]:40.719957,(Daphnia_menucoensis[&index=17]:45.551534,Daphnia_salina[&index=52]:45.551534)[&index=155,posterior=0.998668,age_95%_HPD={9.74048,87.0661}]:51.206884)[&index=156,posterior=0.472352,age_95%_HPD={46.257,150.748}]:22.501104,Daphnia_occidentalis[&index=78]:119.259522)[&index=157,posterior=0.224517,age_95%_HPD={60.4884,168.79}]:45.520238)[&index=158,posterior=1.000000,age_95%_HPD={145.007,201.499}]:17.822552,Simocephalus_vetulus[&index=1]:182.602312)[&index=159,posterior=1.000000,age_95%_HPD={145.751,233.631}]:0.000000;
+End;

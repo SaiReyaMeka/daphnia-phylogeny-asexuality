@@ -1,0 +1,182 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=80;
+	taxlabels
+	Daphnia_ambigua
+	Daphnia_angulata
+	Daphnia_arenata
+	Daphnia_atkinsoni
+	Daphnia_barbata
+	Daphnia_carinata
+	Daphnia_catawba
+	Daphnia_cephalata
+	Daphnia_cheraphila
+	Daphnia_citrina
+	Daphnia_cucullata
+	Daphnia_curvirostris
+	Daphnia_dadayana
+	Daphnia_dentifera
+	Daphnia_dubia
+	Daphnia_exilis
+	Daphnia_galeata
+	Daphnia_gessneri
+	Daphnia_hispanica
+	Daphnia_inopinata
+	Daphnia_ishidai
+	Daphnia_jejuana
+	Daphnia_jollyi
+	Daphnia_korovchinskyi
+	Daphnia_lacustris
+	Daphnia_laevis
+	Daphnia_longicephala
+	Daphnia_longiremis
+	Daphnia_longispina
+	Daphnia_lumholtzi
+	Daphnia_magna
+	Daphnia_magniceps
+	Daphnia_mediterranea
+	Daphnia_melanica
+	Daphnia_mendotae
+	Daphnia_menucoensis
+	Daphnia_middendorffiana
+	Daphnia_minnehaha
+	Daphnia_mitsukuri
+	Daphnia_muddensis
+	Daphnia_neocitrina
+	Daphnia_neoobtusa[&!color=#3f802a]
+	Daphnia_neosalinifera
+	Daphnia_nivalis
+	Daphnia_obtusa[&!color=#3f802a]
+	Daphnia_occidentalis
+	Daphnia_oregonensis
+	Daphnia_ornithocephala
+	Daphnia_parvula
+	Daphnia_peruviana
+	Daphnia_pileata
+	Daphnia_projecta
+	Daphnia_prolata
+	Daphnia_pulex[&!color=#80213d]
+	Daphnia_pulicaria[&!color=#801f25]
+	Daphnia_queenslandensis
+	Daphnia_reflexa
+	Daphnia_retrocurva
+	Daphnia_salina
+	Daphnia_salinifera
+	Daphnia_schodleri
+	Daphnia_similis
+	Daphnia_similoides
+	Daphnia_sinensis
+	Daphnia_sinevi
+	Daphnia_spinulata
+	Daphnia_studeri
+	Daphnia_tenebrosa
+	Daphnia_tewaipounamu
+	Daphnia_thomsoni
+	Daphnia_tibetana
+	Daphnia_umbra
+	Daphnia_villosa
+	Daphniopsis_australis
+	Daphniopsis_ephemeralis
+	Daphniopsis_pusilla
+	Daphniopsis_quadrangula
+	Daphniopsis_truncata
+	Daphniopsis_wardi
+	Simocephalus_vetulus
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] ((((((((Daphnia_ambigua:0.261307,Daphniopsis_ephemeralis:0.255877)[&bootstrap=66]:0.051222,Daphnia_peruviana:0.45398)[&bootstrap=31]:0.009757,((((((((((Daphnia_arenata:0.010061,Daphnia_pulex:0.011063)[&bootstrap=77]:0.001677,(Daphnia_middendorffiana:0.009861,Daphnia_pulicaria:0.015719)[&bootstrap=99]:0.00161)[&bootstrap=70]:0.001574,Daphnia_melanica:0.021842)[&bootstrap=99]:0.043376,Daphnia_tenebrosa:0.090266)[&bootstrap=100]:0.166249,(Daphnia_oregonensis:0.230347,Daphnia_villosa:0.249259)[&bootstrap=99]:0.071669)[&bootstrap=95]:0.044862,Daphnia_mitsukuri:0.274964)[&bootstrap=69]:0.028293,((Daphnia_catawba:0.333033,Daphnia_minnehaha:0.178271)[&bootstrap=74]:0.05082,(Daphnia_parvula:0.007431,Daphnia_retrocurva:0.01254)[&bootstrap=100]:0.231506)[&bootstrap=60]:0.021258)[&bootstrap=72]:0.031236,(Daphnia_pileata:2.0E-6,Daphnia_schodleri:2.0E-6)[&bootstrap=100]:0.217486)[&bootstrap=60]:0.0452,(((Daphnia_cheraphila:0.154443,Daphnia_prolata:0.113802)[&bootstrap=100]:0.142838,Daphnia_longiremis:0.315217)[&bootstrap=48]:0.023567,(Daphnia_neoobtusa:0.284316,Daphnia_obtusa:0.204933)[&bootstrap=62]:0.058974)[&bootstrap=36]:0.011819)[&bootstrap=60]:0.036958,((((Daphnia_cucullata:0.055064,(Daphnia_galeata:0.006185,Daphnia_mendotae:0.00719)[&bootstrap=100]:0.089226)[&bootstrap=100]:0.08189,(Daphnia_dentifera:0.060919,Daphnia_longispina:0.06665)[&bootstrap=99]:0.099619)[&bootstrap=94]:0.013202,(Daphnia_lacustris:0.166688,Daphnia_umbra:0.120543)[&bootstrap=99]:0.075981)[&bootstrap=100]:0.15199,((Daphnia_curvirostris:0.294235,(Daphnia_jejuana:0.09617,Daphnia_sinevi:0.139678)[&bootstrap=100]:0.181782)[&bootstrap=77]:0.057939,(Daphnia_dubia:0.338765,(Daphnia_gessneri:0.137637,Daphnia_laevis:0.1082)[&bootstrap=99]:0.110535)[&bootstrap=86]:0.040452)[&bootstrap=65]:0.027042)[&bootstrap=70]:0.046732)[&bootstrap=51]:0.035737)[&bootstrap=54]:0.025221,(((Daphnia_citrina:0.203484,Daphnia_neocitrina:0.159974)[&bootstrap=100]:0.125913,(Daphnia_ishidai:0.003403,Daphnia_korovchinskyi:2.0E-6)[&bootstrap=100]:0.296054)[&bootstrap=78]:0.026559,(Daphnia_dadayana:0.238245,Daphnia_hispanica:0.346486)[&bootstrap=93]:0.058361)[&bootstrap=75]:0.041443)[&bootstrap=65]:0.052903,(((((((Daphnia_angulata:0.064028,(Daphnia_nivalis:0.045947,Daphnia_thomsoni:0.017437)[&bootstrap=100]:0.091532)[&bootstrap=68]:0.022224,Daphnia_magniceps:0.081231)[&bootstrap=98]:0.053381,(Daphnia_longicephala:0.031989,Daphnia_muddensis:0.044445)[&bootstrap=100]:0.076375)[&bootstrap=98]:0.040579,Daphnia_jollyi:0.240512)[&bootstrap=77]:0.003474,(Daphnia_neosalinifera:0.278424,Daphnia_salinifera:0.156358)[&bootstrap=96]:0.082451)[&bootstrap=78]:0.018463,((Daphnia_cephalata:0.009212,Daphnia_projecta:0.00119)[&bootstrap=100]:0.070203,Daphnia_reflexa:0.08214)[&bootstrap=100]:0.068489)[&bootstrap=84]:0.041244,Daphnia_tewaipounamu:0.198024)[&bootstrap=94]:0.032399)[&bootstrap=43]:0.011908,((((((Daphnia_atkinsoni:0.188447,Daphnia_studeri:0.279831)[&bootstrap=92]:0.04518,Daphnia_tibetana:0.420507)[&bootstrap=84]:0.101522,((Daphnia_queenslandensis:0.192355,(Daphniopsis_australis:0.127698,Daphniopsis_wardi:0.189156)[&bootstrap=99]:0.053009)[&bootstrap=92]:0.022581,(Daphniopsis_pusilla:0.223349,Daphniopsis_truncata:0.248251)[&bootstrap=96]:0.041919)[&bootstrap=96]:0.043802)[&bootstrap=71]:0.056021,((Daphnia_carinata:0.004053,(Daphnia_similis:0.001773,(Daphnia_similoides:0.004136,Daphnia_sinensis:2.0E-6)[&bootstrap=98]:0.002051)[&bootstrap=81]:2.0E-6)[&bootstrap=98]:0.042704,Daphnia_inopinata:0.091007)[&bootstrap=100]:0.104146)[&bootstrap=44]:0.025094,((Daphnia_barbata:0.203088,Daphnia_ornithocephala:0.217693)[&bootstrap=84]:0.039109,Daphniopsis_quadrangula:0.352061)[&bootstrap=59]:0.036001)[&bootstrap=73]:0.02091,(Daphnia_lumholtzi:0.208455,Daphnia_magna:0.411689)[&bootstrap=96]:0.055769)[&bootstrap=74]:0.022461)[&bootstrap=77]:0.057276,(((Daphnia_exilis:0.008593,Daphnia_spinulata:0.00827)[&bootstrap=100]:0.307467,Daphnia_mediterranea:0.187709)[&bootstrap=63]:0.080556,(Daphnia_menucoensis:0.318199,Daphnia_salina:0.17057)[&bootstrap=100]:0.136654)[&bootstrap=59]:0.043304)[&bootstrap=61]:0.04614,Daphnia_occidentalis:0.320398,Simocephalus_vetulus[&!color=#802f80]:0.268461);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=0;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute="bootstrap";
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="bootstrap";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=8;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=true;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="sansserif";
+	set tipLabels.fontSize=8;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=false;
+	set trees.orderType="increasing";
+	set trees.rooting=true;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
